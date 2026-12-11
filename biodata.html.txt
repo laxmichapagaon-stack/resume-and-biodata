@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laxmi Chapagaon - Biodata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+    <header class="hero bio-hero">
+        <div>
+            <h1>PERSONAL BIODATA</h1>
+            <h3>Laxmi Basappa Chapagaon</h3>
+            <p>Personal & Educational Information</p>
+        </div>
+        <div class="monogram">LC</div>
+    </header>
+
+    <section>
+        <h2>Personal Information</h2>
+        <table>
+            <tr><th>Full Name</th><td>Laxmi Basappa Chapagaon</td></tr>
+            <tr><th>Date of Birth</th><td>[31-03-2006]</td></tr>
+            <tr><th>Gender</th><td>[Female]</td></tr>
+            <tr><th>Nationality</th><td>Indian</td></tr>
+            <tr><th>Languages Known</th><td>[Kannada,English,Hindi]</td></tr>
+            <tr><th>Address</th><td>[belagavi]</td></tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Contact Information</h2>
+        <table>
+            <tr><th>Mobile Number</th><td>8660400919</td></tr>
+            <tr><th>Email Address</th><td>24c37.cse@epcet.edu.in</td></tr>
+            <tr><th>LinkedIn</th><td>linkedin.com/in/laxmi-chapagaon-310225341</td></tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Educational Qualifications</h2>
+        <table>
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Year</th>
+            </tr>
+            <tr>
+                <td>BE – Computer Science</td>
+                <td>East Point College of Engineering and Technology</td>
+                <td>2024–2028</td>
+            </tr>
+            <tr>
+                <td>PUC / 12th</td>
+                <td>[Morarji Desai Residential PU College,Nidasoshi]</td>
+                <td>[2024]</td>
+            </tr>
+            <tr>
+                <td>SSLC / 10th</td>
+                <td>[morarji Desai Residential School,Mandoli]</td>
+                <td>[2022]</td>
+            </tr>
+        </table>
+        <p class="accent">Current CGPA: 9.28 / 10</p>
+    </section>
+
+    <section>
+        <h2>Technical Knowledge</h2>
+        <div class="tags">
+            <span>Python</span><span>Java</span><span>C</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            <span>React</span><span>SQL</span><span>MongoDB</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>Personal Strengths</h2>
+        <div class="tags green">
+            <span>Hardworking</span><span>Quick Learner</span>
+            <span>Responsible</span><span>Team Player</span>
+            <span>Adaptable</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>Declaration</h2>
+        <p>I hereby declare that the information provided above is true and correct to the best of my knowledge and belief.</p>
+    </section>
+
+    <div class="laxmi">
+        <div>
+            <strong>Place:</strong> [bangalore]
+            <p><strong>Date:</strong> [11/10/2026]</p>
+        </div>
+        <div class="sign">
+            <strong>Laxmi Basappa Chapagaon</strong>
+            <p>Signature</p>
+        </div>
+    </div>
+
+    <footer>
+        <span>Personal Biodata</span>
+        <button onclick="downloadPDF()">Download Biodata PDF</button>
+    </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

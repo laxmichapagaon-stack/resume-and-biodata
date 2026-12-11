@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laxmi Chapagaon - Resume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+    <header class="hero">
+        <div>
+            <h1>Laxmi Basappa Chapagaon</h1>
+            <h3>Computer Science Engineering Student</h3>
+            <p>Aspiring Software Developer | Technology Enthusiast</p>
+        </div>
+        <div class="monogram">LC</div>
+    </header>
+
+    <div class="contact">
+        <span>✉ 24c37.cse@epcet.edu.in</span>
+        <span>☎ 8660400919</span>
+        <a href="https://www.linkedin.com/in/laxmi-chapagaon-310225341/" target="_blank">LinkedIn Profile</a>
+    </div>
+
+    <section>
+        <h2>Professional Summary</h2>
+        <p>Motivated Computer Science Engineering student with a strong academic record and an interest in software development, programming and emerging technologies. Interested in applying technical knowledge to practical projects while continuously improving problem-solving and analytical skills.</p>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <div class="entry">
+            <strong>Bachelor of Engineering – Computer Science</strong>
+            <span class="year">2024 – 2028</span>
+        </div>
+        <p>East Point College of Engineering and Technology, Bangalore</p>
+        <p class="accent">CGPA: 9.28 / 10</p>
+    </section>
+
+    <section>
+        <h2>Technical Skills</h2>
+        <div class="tags">
+            <span>Python</span><span>Java</span><span>C</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            <span>React</span><span>Node.js</span><span>Express.js</span>
+            <span>MongoDB</span><span>SQL</span><span>DBMS</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>Academic Projects</h2>
+        <div class="project">
+            <strong>AI-Based Cybersecurity Threat Detection</strong>
+            <p>Developed an application to analyse activity logs and identify potentially suspicious behaviour using machine learning techniques, including Isolation Forest.</p>
+            <small>Python | Machine Learning</small>
+        </div>
+        <div class="project">
+            <strong>Footstep Power Generation System</strong>
+            <p>Designed an Arduino-based prototype demonstrating energy generation from footsteps, with an LCD display for output.</p>
+            <small>Arduino | Embedded Systems</small>
+        </div>
+        <div class="project">
+            <strong>Contact Management Application</strong>
+            <p>Worked on a web application for managing contact information with frontend and backend functionality.</p>
+            <small>React | Node.js | Express.js | MongoDB</small>
+        </div>
+    </section>
+
+    <section>
+        <h2>Core Strengths</h2>
+        <div class="tags green">
+            <span>Problem Solving</span><span>Analytical Thinking</span>
+            <span>Teamwork</span><span>Adaptability</span>
+            <span>Continuous Learning</span>
+        </div>
+    </section>
+
+    <footer>
+        <span>Professional Resume</span>
+        <button onclick="downloadPDF()">Download Resume PDF</button>
+    </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
